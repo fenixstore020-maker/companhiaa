@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A | CNPJ Ativo 42.580.092/0014-90</title>
+  <meta name="description" content="COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A — CNPJ 42.580.092/0014-90 (Situação Ativa). Avenida da Universidade, 2543, Benfica, Fortaleza/CE - CEP 60020-180." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-page: #f4f6f9;
+      --bg-card: #ffffff;
+      --bg-accent-soft: #e6ebf2;
+      --text-primary: #141c24;
+      --text-secondary: #4a5568;
+      --brand-primary: #1e3a8a;
+      --brand-primary-hover: #172554;
+      --badge-green-bg: #dcfce7;
+      --badge-green-text: #15803d;
+      --border-color: #dce2ec;
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, .serif {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.15;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* BARRA DE VERIFICAÇÃO CADASTRAL */
+    .trust-bar {
+      background-color: var(--text-primary);
+      color: #f8fafc;
+      font-size: 0.8rem;
+      padding: 9px 20px;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .trust-bar .active-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(22, 163, 74, 0.22);
+      color: #86efac;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      margin-left: 6px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(244, 246, 249, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .brand-logo small {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-primary);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 52px 0 60px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--badge-green-text);
+      background: var(--badge-green-bg);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.1rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--brand-primary);
+      font-weight: 600;
+    }
+
+    .hero-subtitle {
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .hero-legal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--brand-primary);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 26px;
+      font-size: 0.9rem;
+    }
+
+    .hero-legal-box strong {
+      display: block;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .hero-legal-box span {
+      display: block;
+      color: var(--text-secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: var(--radius-md);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--brand-primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brand-primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-accent-soft);
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      display: block;
+    }
+
+    .cnpj-floating-badge {
+      position: absolute;
+      bottom: -16px;
+      left: 18px;
+      right: 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: #16a34a;
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    /* SEÇÕES */
+    .section {
+      padding: 60px 0;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .pillar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+    }
+
+    .pillar-num {
+      display: inline-block;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: 10px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* HISTÓRIA */
+    .story-box {
+      background: var(--bg-accent-soft);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .story-year {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 3.2rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      line-height: 1;
+    }
+
+    .story-year small {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-top: 6px;
+    }
+
+    .story-content h2 {
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+    }
+
+    .story-content p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* FICHA CADASTRAL COMPLETA */
+    .registry-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .registry-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .registry-item {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
+    }
+
+    .registry-item:nth-child(2n) {
+      border-right: none;
+    }
+
+    .registry-item.full-row {
+      grid-column: 1 / -1;
+      border-right: none;
+    }
+
+    .registry-item.last-row {
+      border-bottom: none;
+    }
+
+    .registry-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .registry-value {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    /* QUADRO DE ADMINISTRADORES */
+    .directors-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .directors-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+    }
+
+    .directors-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 24px;
+      font-size: 0.88rem;
+    }
+
+    .director-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .director-row span {
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+    }
+
+    /* RODAPÉ */
+    footer {
+      background: var(--text-primary);
+      color: #e2e8f0;
+      padding: 52px 0 30px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-cta h2 {
+      font-size: 1.85rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .footer-cta p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      max-width: 440px;
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.94rem;
+    }
+
+    .footer-contact strong {
+      color: #ffffff;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .footer-phone {
+      display: inline-block;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #93c5fd;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .story-box,
+      .directors-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-links {
+        display: none;
+      }
+      .pillars-grid,
+      .registry-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .registry-item {
+        border-right: none;
+      }
+      .hero-media img {
+        height: 270px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR COM RAZÃO SOCIAL, ENDEREÇO E CNPJ ATIVO -->
+  <div class="trust-bar">
+    <strong>COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A</strong> · CNPJ 42.580.092/0014-90
+    <span class="active-tag">● CNPJ ATIVO</span>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand-logo">
+        COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A
+        <small>Av. da Universidade, 2543 · Benfica · Fortaleza/CE</small>
+      </a>
+      <nav class="nav-links">
+        <a href="#servicos">Atuação</a>
+        <a href="#historia">Empresa</a>
+        <a href="#cadastro">Dados Cadastrais</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">● CNPJ Ativo · 42.580.092/0014-90 · Benfica, Fortaleza/CE</span>
+          <h1>Distribuição atacadista de <em>peças automotivas.</em></h1>
+          <p class="hero-subtitle">Operação regional em Fortaleza desde 05/10/1998 dedicada ao comércio por atacado de peças e acessórios novos para veículos automotores e motocicletas.</p>
+
+          <!-- BLOCO DESTACADO DE RAZÃO SOCIAL E ENDEREÇO -->
+          <div class="hero-legal-box">
+            <strong>Razão Social: COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A</strong>
+            <span><strong>Endereço:</strong> Avenida da Universidade, 2543, Bairro Benfica — Fortaleza/CE · CEP 60020-180</span>
+            <span><strong>Situação Cadastral:</strong> CNPJ Ativo (42.580.092/0014-90) · Filial</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="tel:+558525400000" class="btn btn-primary">
+              (85) 2540-0000
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Da+Universidade,+2543+-+Benfica,+Fortaleza+-+CE,+60020-180" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Ver endereço no mapa
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80" alt="Centro de distribuição de peças automotivas em Fortaleza" />
+          <div class="cnpj-floating-badge">
+            <span><span class="status-dot"></span>CNPJ Ativo · 42.580.092/0014-90</span>
+            <span>Fortaleza/CE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PILARES DE ATUAÇÃO -->
+    <section id="servicos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Atividades e linhas de fornecimento</h2>
+          <p>Distribuição atacadista especializada conforme atividades econômicas registradas na Receita Federal.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Autopeças Novas</h3>
+            <p>Comércio por atacado de peças novas de reposição para veículos automotores (CNAE 45.30-7-01).</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Acessórios Automotivos</h3>
+            <p>Linha completa de acessórios, componentes elétricos, filtros e itens técnicos para linha leve e pesada.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Motocicletas e Motonetas</h3>
+            <p>Comércio por atacado de peças e acessórios para motocicletas e motonetas (CNAE 45.41-2-02).</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">04</span>
+            <h3>Abastecimento Regional</h3>
+            <p>Operação logística estruturada no bairro Benfica para atendimento de varejistas, oficinas e frotas no Ceará.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HISTÓRIA E ESTRUTURA CORPORATIVA -->
+    <section id="historia" class="section">
+      <div class="container">
+        <div class="story-box">
+          <div class="story-year">
+            1998
+            <small>Abertura da Filial</small>
+          </div>
+          <div class="story-content">
+            <h2>Mais de 28 anos de atuação no bairro Benfica, em Fortaleza.</h2>
+            <p>
+              Aberta em <strong>05/10/1998</strong> na Avenida da Universidade, 2543, a <strong>COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A</strong> (CNPJ <strong>42.580.092/0014-90</strong>) integra uma rede nacional com matriz em São Paulo/SP (CNPJ 42.580.092/0001-76) e 70 filiais ativas no país, operando sob regime de Lucro Real e capital social integralizado de R$ 549.826.832,44.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CADASTRO COMPLETO DA EMPRESA -->
+    <section id="cadastro" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cadastro completo da empresa</h2>
+          <p>Informações públicas oficiais conforme base da Receita Federal.</p>
+        </div>
+
+        <div class="registry-card">
+          <div class="registry-grid">
+            <div class="registry-item">
+              <span class="registry-label">Razão social</span>
+              <span class="registry-value">COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">CNPJ</span>
+              <span class="registry-value">42.580.092/0014-90 (42580092001490)</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Situação cadastral</span>
+              <span class="registry-value">
+                <span class="status-pill">● CNPJ ATIVO · desde 25/07/2023</span>
+              </span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Data de abertura</span>
+              <span class="registry-value">05/10/1998 (28 anos de atividade)</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Natureza jurídica</span>
+              <span class="registry-value">205-4 · Sociedade Anônima Fechada</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Tipo de unidade e matriz</span>
+              <span class="registry-value">Filial · Matriz em São Paulo/SP (42.580.092/0001-76)</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Capital social (Grupo)</span>
+              <span class="registry-value">R$ 549.826.832,44</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Regime tributário / Porte</span>
+              <span class="registry-value">Lucro Real · Não optante Simples Nacional / MEI</span>
+            </div>
+
+            <div class="registry-item full-row">
+              <span class="registry-label">Atividade econômica principal (CNAE)</span>
+              <span class="registry-value">45.30-7-01 · Comércio por atacado de peças e acessórios novos para veículos automotores</span>
+            </div>
+
+            <div class="registry-item full-row">
+              <span class="registry-label">Atividade econômica secundária (CNAE)</span>
+              <span class="registry-value">45.41-2-02 · Comércio por atacado de peças e acessórios para motocicletas e motonetas</span>
+            </div>
+
+            <div class="registry-item full-row last-row">
+              <span class="registry-label">Endereço completo</span>
+              <span class="registry-value">Avenida da Universidade, 2543, Bairro Benfica — Fortaleza/CE · CEP 60020-180</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- QUADRO DE SÓCIOS E ADMINISTRADORES -->
+        <div class="directors-card">
+          <h3>Quadro de Diretoria e Conselho de Administração</h3>
+          <div class="directors-grid">
+            <div class="director-row"><strong>Conrado Comolatti Ruivo</strong><span>Presidente (desde 11/06/2018)</span></div>
+            <div class="director-row"><strong>Randal Juliano Dias Bevilacqua</strong><span>Diretor (desde 19/07/2023)</span></div>
+            <div class="director-row"><strong>Marcelo Danielli</strong><span>Diretor (desde 01/02/2024)</span></div>
+            <div class="director-row"><strong>Paulo Cesar Alcarria</strong><span>Diretor (desde 20/09/2024)</span></div>
+            <div class="director-row"><strong>Sidney Catania</strong><span>Diretor (desde 04/04/2025)</span></div>
+            <div class="director-row"><strong>Alessandra Rosa Abrahao Orlando</strong><span>Diretor (desde 22/09/2025)</span></div>
+            <div class="director-row"><strong>Diego Comolatti</strong><span>Conselheiro de Administração (desde 24/07/2024)</span></div>
+            <div class="director-row"><strong>Roberto Szachnowicz</strong><span>Conselheiro de Administração (desde 24/07/2024)</span></div>
+            <div class="director-row"><strong>Sergio Comolatti</strong><span>Conselheiro de Administração (desde 24/07/2024)</span></div>
+            <div class="director-row"><strong>Cledorvino Belini</strong><span>Conselheiro de Administração (desde 07/02/2025)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-cta">
+          <h2>COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A</h2>
+          <p>Empresa com CNPJ ativo (42.580.092/0014-90) operando no comércio atacadista de peças e acessórios automotivos em Fortaleza/CE.</p>
+        </div>
+
+        <div class="footer-contact">
+          <div>
+            <strong>Endereço Completo</strong>
+            Avenida da Universidade, 2543<br />
+            Bairro Benfica — Fortaleza/CE · CEP 60020-180
+          </div>
+
+          <div>
+            <strong>Situação e Contato</strong>
+            CNPJ Ativo · 42.580.092/0014-90<br />
+            <a href="tel:+558525400000" class="footer-phone">(85) 2540-0000</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A · CNPJ 42.580.092/0014-90 · CNPJ ATIVO</span>
+        <span>Avenida da Universidade, 2543 — Benfica, Fortaleza/CE · CEP 60020-180</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
